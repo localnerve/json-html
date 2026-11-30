@@ -1,6 +1,6 @@
 {
   "name": "@localnerve/json-html",
-  "version": "12.0.1",
+  "version": "12.0.2",
   "description": "A command to convert json to collapsible html using stdin/out",
   "homepage": "https://github.com/localnerve/json-html#readme",
   "main": "lib/index.js",
@@ -50,11 +50,11 @@
   "devDependencies": {
     "picklr": "latest",
     "@eslint/js": "10.0.1",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "globals": "17.14.0"
   },
   "overrides": {
-    "minimatch": "^11.0.8"
+    "minimatch": "^11.0.9"
   },
   "engines": {
     "node": ">= 22"
