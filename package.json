@@ -54,7 +54,7 @@
     "globals": "17.15.0"
   },
   "overrides": {
-    "minimatch": "^11.0.9"
+    "minimatch": "^11.0.10"
   },
   "engines": {
     "node": ">= 22"
